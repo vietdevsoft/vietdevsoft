@@ -6,14 +6,17 @@
 
 <br>
 
-<a href="mailto:vietdevsoft@gmail.com">
-  <img src="https://img.shields.io/badge/Email-vietdevsoft-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/vietdevsoft">
-  <img src="https://img.shields.io/badge/GitHub-vietdevsoft-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://www.facebook.com/thocodek7">
+  <img src="https://img.shields.io/badge/Facebook-thocodek7-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
 </a>
 <a href="https://t.me/hvtools">
-  <img src="https://img.shields.io/badge/Telegram-hvtools-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Telegram-HVTOOLS-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+<a href="https://zalo.me/0386184657">
+  <img src="https://img.shields.io/badge/Zalo-Contact-0068FF?style=for-the-badge"/>
+</a>
+<a href="https://github.com/hvsoftware26">
+  <img src="https://img.shields.io/badge/HVSOFTWARE26-Team_Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -110,21 +113,19 @@ I prefer readable code, clear module boundaries, explicit data flow, and enginee
 
 ---
 
-### Infrastructure & Deployment
+### Infrastructure & Basic Deployment
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,git,github&theme=dark"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VPS-111827?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SSH-0F172A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Ubuntu_VPS-Basic_Deployment-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nginx-Reverse_Proxy-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SSH-Server_Access-0F172A?style=for-the-badge"/>
 </p>
 
-`Uvicorn` · `Reverse Proxy` · `systemd` · `Environment Variables` · `Server Debugging`
+`FastAPI Deployment` · `Uvicorn` · `Nginx Reverse Proxy` · `systemd` · `SSH` · `Environment Variables` · `Basic Server Debugging`
 
 ---
 
@@ -176,18 +177,18 @@ Optimize
 </td>
 <td width="33%" valign="top">
 
-### Deployment
+### Basic Deployment
 
 ```text
-Application
+FastAPI App
      ↓
 Uvicorn
      ↓
 Nginx
      ↓
-Linux VPS
+Ubuntu VPS
      ↓
-Debug & Maintain
+Basic Debugging
 ```
 
 </td>
@@ -206,7 +207,7 @@ Debug & Maintain
 
 `FastAPI` `PostgreSQL` `JWT`
 
-Inventory management system with authentication, role-based flows, product management, inventory transactions, orders, and Linux deployment experience.
+Inventory management system with authentication, role-based flows, product management, inventory transactions, orders, and basic Ubuntu VPS deployment experience.
 
 </td>
 <td width="50%" valign="top">
