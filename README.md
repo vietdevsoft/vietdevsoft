@@ -97,7 +97,7 @@ I prefer readable code, clear module boundaries, explicit data flow, and enginee
 
 ---
 
-### Databases & Data Storage
+### Databases
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres&theme=dark"/>
@@ -105,34 +105,31 @@ I prefer readable code, clear module boundaries, explicit data flow, and enginee
 
 <p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-1E293B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Relational_Data-334155?style=for-the-badge"/>
 </p>
 
-`Schema Design` · `CRUD` · `Relations` · `Transactions` · `Query Thinking`
+`Schema Design` · `Transactions` · `Relational Data`
 
 ---
 
 ### Infrastructure & Basic Deployment
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,git,github&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx&theme=dark"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Ubuntu_VPS-Basic_Deployment-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
   <img src="https://img.shields.io/badge/Nginx-Reverse_Proxy-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SSH-Server_Access-0F172A?style=for-the-badge"/>
 </p>
 
-`FastAPI Deployment` · `Uvicorn` · `Nginx Reverse Proxy` · `systemd` · `SSH` · `Environment Variables` · `Basic Server Debugging`
+`SSH` · `Uvicorn` · `systemd` · `Environment Variables`
 
 ---
 
-### Languages, Systems & Tools
+### Development Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,git,github,ubuntu,vscode,postman&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
 </p>
 
 ---
