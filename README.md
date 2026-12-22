@@ -25,21 +25,85 @@
 
 ## ABOUT ME
 
-```text
-Backend Developer
-      ↓
-Python / FastAPI
-      ↓
-REST APIs / Authentication
-      ↓
-PostgreSQL / Linux
-      ↓
-Automation & Deployable Systems
-```
-
 I focus on **Python backend development**, API design, automation, desktop tools, and practical system deployment.
 
 I prefer readable code, clear module boundaries, explicit data flow, and engineering decisions that improve maintainability and scalability.
+
+---
+
+## WORK EXPERIENCE
+
+<p>
+  <img src="./assets/companies/healthchain.webp" width="190" alt="HealthChain"/>
+</p>
+
+**Backend Developer** &nbsp; · &nbsp; `Internship` &nbsp; · &nbsp; `6 months`  
+**Client:** Thanh Nhan Hospital
+
+`Backbone.js` `Gonrin` `Sanic` `Flask API` `JWT` `Redis` `PostgreSQL`
+
+### KhoaSanYC — Obstetrics Analytics Dashboard
+
+Contributed to the development of a dashboard and clinical workspace for doctors and departmental managers in the hospital's on-demand obstetrics department.
+
+- Developed and integrated backend APIs for patient records, staff and duty schedules, delivery rooms, and surgery/procedure schedules.
+- Built reporting and monitoring views for patient visits, inpatient admissions, deliveries, discharges, bed utilization, and obstetric services.
+- Supported birth certificate workflows and mother–newborn monitoring; worked with PostgreSQL for data retrieval, JWT for authentication and authorization, and Redis for caching.
+
+### KhoHCQT — Administrative Supply Warehouse Management
+
+Developed the complete application for managing the hospital's administrative supply warehouse and coordinating material allocation requests from departments and wards.
+
+- Implemented workflows to manage, track, and coordinate supply requests submitted by departments and wards.
+- Implemented inventory item management, stock receipts, stock issues, and warehouse stock tracking.
+- Built statistical reports to monitor departmental supply requests, inventory movements, and material usage.
+
+---
+
+<p>
+  <img src="./assets/companies/accs.webp" width="190" alt="ACCS"/>
+</p>
+
+**Fullstack Developer** &nbsp; · &nbsp; `Remote` &nbsp; · &nbsp; `1 year`
+
+`Python` `PyQt5` `PyQt6` `FastAPI` `SQLite` `PostgreSQL` `Requests` `BeautifulSoup`
+
+### DichVuCong — Public Service Workflow Automation
+
+Developed an internal desktop application for tax-related public service workflows, electronic tax systems, and enterprise data processing.
+
+- Collected, processed, and standardized data from public service systems; handled Excel data and stored information for internal operations.
+- Built PyQt interfaces for staff, backend APIs for communication between modules, and database workflows using SQLite and PostgreSQL.
+- Automated repetitive tasks and moved long-running processing to background threads to keep the interface responsive when working with multiple businesses or records.
+
+---
+
+<p>
+  <img src="./assets/companies/we-tech.webp" width="190" alt="WE-TECH"/>
+</p>
+
+**Fullstack Developer** &nbsp; · &nbsp; `Remote` &nbsp; · &nbsp; `1 year`
+
+`Python` `PyQt5` `PyQt6` `FastAPI` `SQLite` `PostgreSQL` `QThread`
+
+### TaxSoft — Corporate Tax Declaration Management
+
+Developed desktop software for batch downloading, processing, and managing tax declarations, notices, tax obligations, payment documents, and related records across multiple businesses and accounts.
+
+### TAXBOT — Bulk Tax Identification Lookup
+
+Developed automated bulk tax identification number lookup, result processing, and aggregation to reduce repetitive manual operations.
+
+### LookupBHXH — Social Insurance Lookup
+
+Developed software for batch lookup and aggregation of social insurance information, including Excel data processing and the handling of multiple lookup cases within a single workflow.
+
+### GENISIS-Manager — Software & User Management
+
+Developed management features for users, software products, license keys, top-up history, security information, revenue, and software usage activity.
+
+- Applied FastAPI and relational databases to support backend operations and data management.
+- Used QThread and multithreading for long-running download, lookup, and data processing tasks to maintain desktop interface responsiveness.
 
 ---
 
@@ -114,7 +178,7 @@ I prefer readable code, clear module boundaries, explicit data flow, and enginee
 ### Infrastructure & Basic Deployment
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=ubuntu,nginx&theme=dark"/>
 </p>
 
 <p align="center">
@@ -131,129 +195,6 @@ I prefer readable code, clear module boundaries, explicit data flow, and enginee
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
 </p>
-
----
-
-## ENGINEERING FOCUS
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### Backend Engineering
-
-```text
-Request
-   ↓
-Router
-   ↓
-Service
-   ↓
-Data Access
-   ↓
-PostgreSQL
-```
-
-</td>
-<td width="33%" valign="top">
-
-### Automation
-
-```text
-Manual Workflow
-      ↓
-Analyze Steps
-      ↓
-Automate
-      ↓
-Validate
-      ↓
-Optimize
-```
-
-</td>
-<td width="33%" valign="top">
-
-### Basic Deployment
-
-```text
-FastAPI App
-     ↓
-Uvicorn
-     ↓
-Nginx
-     ↓
-Ubuntu VPS
-     ↓
-Basic Debugging
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## SELECTED WORK
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Stock-Pro](https://github.com/vietdevsoft/Stock-Pro)
-
-`FastAPI` `PostgreSQL` `JWT`
-
-Inventory management system with authentication, role-based flows, product management, inventory transactions, orders, and basic Ubuntu VPS deployment experience.
-
-</td>
-<td width="50%" valign="top">
-
-### [TaxSoft](https://github.com/hvsoftware26/Taxsoft)
-
-`Python` `XML` `Automation`
-
-Team project focused on processing tax declaration data, XML workflows, validation rules, and automation for practical tax-related operations.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### [LookupBHXH](https://github.com/hvsoftware26/LookupBHXH) 
-
-`Python` `Automation` `Data Processing`
-
-Team project focused on automated lookup workflows, data collection, request handling, validation, and processing social insurance information.
-
-</td>
-<td width="50%" valign="top">
-
-### Backend & Automation Practice
-
-`FastAPI` `Playwright` `Selenium`
-
-Practical backend and automation work involving API flows, browser control, HTTP request analysis, and reusable Python tools.
-
-</td>
-</tr>
-</table>
-
----
-
-## SOFT SKILLS
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Teamwork-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Self_Learning-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Problem_Solving-0F766E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Debugging_Mindset-B45309?style=for-the-badge"/>
-
-</div>
-
-`Team Collaboration` · `Independent Learning` · `Problem Solving` · `Self Debugging` · `Practical Thinking`
 
 ---
 
@@ -279,46 +220,6 @@ Clean Architecture
    ↓
 Maintainable Backend Systems
 ```
-
----
-
-## BACKEND ROADMAP
-
-```text
-Backend Developer
-        ↓
-Python Backend Engineer
-        ↓
-Senior Backend Engineer
-        ↓
-Software Engineer
-        ↓
-Software Architect
-```
-
----
-
-## GITHUB ACTIVITY
-
-<div align="center">
-
-<br>
-
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=vietdevsoft&bg_color=0D1117&color=38BDF8&line=2563EB&point=7C3AED&area=true&area_color=1D4ED8&hide_border=true&custom_title=BACKEND%20%2F%20AUTOMATION%20ACTIVITY"/>
-
-</div>
-
----
-
-## CURRENT PRIORITIES
-
-<div align="center">
-
-`Python Backend` · `FastAPI` · `PostgreSQL`
-
-`Automation` · `Testing` · `Redis` · `System Design Basic`
-
-</div>
 
 ---
 
